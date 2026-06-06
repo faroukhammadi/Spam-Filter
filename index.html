@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width"/>
+<title>Spam Filter Max Pro</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div class="wrapper">
+
+  <div class="badge">Spam Detection Engine v2.0</div>
+
+  <h1>Is it <span>Spam?</span></h1>
+  <p class="subtitle">// Advanced pattern-matching filter<br>// Drop a message → get an instant verdict</p>
+
+  <div class="stats-row">
+    <div class="stat-box"><div class="stat-num" id="s-scanned">0</div><div class="stat-label">Scanned</div></div>
+    <div class="stat-box"><div class="stat-num red" id="s-spam">0</div><div class="stat-label">Spam</div></div>
+    <div class="stat-box"><div class="stat-num green" id="s-safe">0</div><div class="stat-label">Clean</div></div>
+  </div>
+
+  <div class="input-panel">
+    <div class="input-label">
+      <span>// Message input</span>
+      <span id="char-count">0 chars</span>
+    </div>
+    <textarea id="message-input" rows="5" placeholder="Paste or type a message to analyze..."></textarea>
+  </div>
+
+  <button class="scan-btn" id="check-btn">⚡ Scan Message</button>
+
+  <div class="result-card" id="result-card">
+    <span class="result-icon" id="result-icon"></span>
+    <div class="result-verdict" id="result-verdict"></div>
+    <div class="result-detail" id="result-detail"></div>
+    <div class="match-tags" id="match-tags"></div>
+  </div>
+
+  <button class="clear-btn" id="clear-btn">↺ Clear &amp; Scan Again</button>
+</div>
+
+<footer>&copy; freeCodeCamp — Spam Filter Max Pro</footer>
+<script src="js.js"></script>
+</body>
+</html>
